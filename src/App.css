@@ -1,0 +1,22 @@
+* {
+  padding: 0px;
+  box-sizing: border-box;
+  margin: 0px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+button {
+  cursor: pointer;
+  transition: .5s ease-in-out;
+  border: none;
+}
+
+button:hover {
+  opacity: .7;
+}
+
+select,
+input {
+  outline: none;
+  border: none;
+}
